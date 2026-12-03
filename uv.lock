@@ -1,6 +1,6 @@
 version = 1
 revision = 3
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 [[package]]
 name = "python-dotenv"
@@ -13,17 +13,19 @@ wheels = [
 
 [[package]]
 name = "rtms"
-version = "1.1.0"
+version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/29/be27d51696d30a25e8fdeab9b3325256d8bbfbadc2e9631f00bcf0e717bc/rtms-1.1.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:9eef6f977a9c29ef6de1f008a02d057e667fe16a429998c6742b484a197cca88", size = 8363236, upload-time = "2026-04-16T11:59:07.292Z" },
-    { url = "https://files.pythonhosted.org/packages/80/fc/0741c6787cd7f6d4f7054cd1506b56c0596400a3dcdd52a9a49bad4bdea9/rtms-1.1.0-cp310-cp310-manylinux_2_34_x86_64.whl", hash = "sha256:e1d6921c91fe2d6cf61a6d7ba229afc95f7322bf741bfa65565431234b65c859", size = 5825436, upload-time = "2026-04-16T11:59:09.749Z" },
-    { url = "https://files.pythonhosted.org/packages/86/fa/d2c57cf3261f46008a7c0646d2019011478ddce99ebcafb5c790cedb4b36/rtms-1.1.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:57a9fe855ed32070cbd7fb84076c189a834585a5e029222ecefaaca57f7efd5c", size = 8364457, upload-time = "2026-04-16T11:59:12.043Z" },
-    { url = "https://files.pythonhosted.org/packages/10/ef/8ae8722605674d243d6a27dc2b9c3e8b930351fa92bd09cad22dced1dc2a/rtms-1.1.0-cp311-cp311-manylinux_2_34_x86_64.whl", hash = "sha256:0488309a4db9861e8dd4d1f07b3824e22e8c3556403d04ac3216018558556885", size = 5826755, upload-time = "2026-04-16T11:59:13.969Z" },
-    { url = "https://files.pythonhosted.org/packages/2c/74/f7af5085ec375e61dfb88b343c7f307fffd80d1d891bb3f2c723382a701d/rtms-1.1.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:0976aaac5fdfaa4f7b604beec750f4a48184fa193be211d54833c9abd7acf6b8", size = 8365240, upload-time = "2026-04-16T11:59:16.039Z" },
-    { url = "https://files.pythonhosted.org/packages/4f/6e/3febdf9107ad8213531b705a8e250092d3709927fff35eab161a9ce14fc8/rtms-1.1.0-cp312-cp312-manylinux_2_34_x86_64.whl", hash = "sha256:70d935902b2c660a6bd21875b1d205f83e00426b28fc33f887637b52df9f56ed", size = 5829625, upload-time = "2026-04-16T11:59:18.196Z" },
-    { url = "https://files.pythonhosted.org/packages/a9/37/fbe71afe4fdd6930f9aabfc4474cf1153e1655167899f3c3d565f824d99c/rtms-1.1.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:818728a5e8175830a1fb85ae143324b3c3f14ca6cde7f0b054e8e4ceb302fe16", size = 8365224, upload-time = "2026-04-16T11:59:19.792Z" },
-    { url = "https://files.pythonhosted.org/packages/10/d6/9acd362600c701d4677921f273806be64dbd0ff0552068ca75a0236081e6/rtms-1.1.0-cp313-cp313-manylinux_2_34_x86_64.whl", hash = "sha256:46bf6e2f132c3e0b99096a59fa0ee66f3717390861555344a67880366f4ad8a0", size = 5829713, upload-time = "2026-04-16T11:59:22.295Z" },
+    { url = "https://files.pythonhosted.org/packages/62/c6/c0cfc7dffedf5c0e55d4a8cf263f4f0e3dd36a5562fa59d499362f46ede2/rtms-1.2.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:b81aa601c0ac9871f10c44dc936e5c389bb2ea284461ab31f8f621f3fb9eddd6", size = 8427426, upload-time = "2026-12-03T20:21:48.49Z" },
+    { url = "https://files.pythonhosted.org/packages/67/f8/0b90252d9043607d5f9caf4b6258737bd3d2fa4d2ba76e8f7a5fec391f41/rtms-1.2.0-cp311-cp311-manylinux_2_34_x86_64.whl", hash = "sha256:9b717d9efc56290f663e16044154282646d304a119c46d60f46fc8bbd7e9d1ab", size = 13864030, upload-time = "2026-12-03T20:21:50.956Z" },
+    { url = "https://files.pythonhosted.org/packages/df/1b/89ba894b059215c0838a26700836cc97ffe0cff10ed78bd16165d706fb9c/rtms-1.2.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:075c0c3f83ca027e76adb1e08015b70a25ae67884e6667734ad75dd9c88438e1", size = 8428866, upload-time = "2026-12-03T20:21:53.558Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/ab/67fcf264e07f2fbdd0b4bef0ab7c618aa1d3d2128162b2ee4dd10064367c/rtms-1.2.0-cp312-cp312-manylinux_2_34_x86_64.whl", hash = "sha256:842876d7e0b92eaf72245882e6324cea928f2bda75d989be0eab3114fbe54e7c", size = 13867569, upload-time = "2026-12-03T20:21:56.591Z" },
+    { url = "https://files.pythonhosted.org/packages/81/67/3e26a479007f742d807124932c9ae64a42b06d8c1dba481a83ed20b8fddc/rtms-1.2.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:31540a868a3ae56ad3f0e766b4cfee6ee3291736af58f026b3e8fb9f4f959ae1", size = 8428890, upload-time = "2026-12-03T20:21:59.444Z" },
+    { url = "https://files.pythonhosted.org/packages/33/03/6072deceec81d5a2c0c2c27bb1cf0139af41f971163658b2f713865388c2/rtms-1.2.0-cp313-cp313-manylinux_2_34_x86_64.whl", hash = "sha256:cd32bee39e3f43e93186642b8c33ef92ade7c55261a0995696c8899521448c2f", size = 13867608, upload-time = "2026-12-03T20:22:02.085Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/d3/b8d047e0c7aae1253aa6bc04f6627d1dc4b99df8ee20440b52baa0c544dc/rtms-1.2.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:6760def4d1eb1bc1f7c9e8153867ad6383eef2010a3689875a06d63c4606b5f3", size = 8429293, upload-time = "2026-12-03T20:22:04.954Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/2a/4915982b96aabdfb7f98e1a7bf328dbdbc0662e3cd0fff4571bf58bd6d74/rtms-1.2.0-cp314-cp314-manylinux_2_34_x86_64.whl", hash = "sha256:bcd55ac28e07432f2b7f311944ad7b1802344df2ff3e44a7256f68c50c580192", size = 13867984, upload-time = "2026-12-03T20:22:07.781Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/1e/8f598dd2b43e71347c2f43a32ee314081ece4025e336bddf66a93bde1ca3/rtms-1.2.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:b232e9679a101dacd472a524a03795a8e19377201c1e8656d29fe2c91cf54717", size = 8429294, upload-time = "2026-12-03T20:22:10.414Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/ae/c829dbe73be0327ac916f1f81d6a333c6751dcc9f413306f1ff368542749/rtms-1.2.0-cp315-cp315-manylinux_2_34_x86_64.whl", hash = "sha256:c0148710cf32fc7dab8af28001488a410e37f8cb4d5c29d4b31bcc85b2b3b659", size = 13867986, upload-time = "2026-12-03T20:22:13.381Z" },
 ]
 
 [[package]]
@@ -38,5 +40,5 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "python-dotenv", specifier = ">=1.2.1" },
-    { name = "rtms", specifier = ">=1.1.0" },
+    { name = "rtms", specifier = ">=1.2.0" },
 ]
